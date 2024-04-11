@@ -1,3 +1,5 @@
+# WIP: Wiki for Version 2.0 only - Not Current Version
+
 ### macOS Onboarder for Jamf School
 
 why this tool was created
