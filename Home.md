@@ -1,8 +1,8 @@
-# macOS Onboarder for Jamf School
+### macOS Onboarder for Jamf School
 
 why this tool was created
 
-# What Does macOS Onboarder for Jamf School Do?
+### What Does macOS Onboarder for Jamf School Do?
 
 Tool overview
 
