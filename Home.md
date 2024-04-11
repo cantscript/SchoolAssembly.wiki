@@ -6,6 +6,13 @@ why this tool was created
 
 Tool overview
 
+### macOS Onboarding Tool Dependancies
+
+list dependancies
+
+### macOS Onboarder Elements
+
+explain the things needed to use the tool
 
 
 
