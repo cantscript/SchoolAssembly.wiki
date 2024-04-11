@@ -1,4 +1,4 @@
-## Required Keys
+## Required Keys
 
 ### `AppInstalls` Key
 [`array` of `dict`]
