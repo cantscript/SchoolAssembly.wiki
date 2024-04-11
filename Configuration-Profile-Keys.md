@@ -11,7 +11,7 @@
 ## Optional Keys
 
 ### `runLocal` Key
-[`bool`]
+[`bool`] \
 default: `false`
 
 This option is used to toggle between deployment and testing modes. 
