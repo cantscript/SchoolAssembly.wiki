@@ -25,12 +25,14 @@ If this key is **not** present in the configuration profile it will default to `
 Running macOS Onboarder locally **without** setting this key to `true` will result in failed Installomator installations
 
 ### `appLogging` Key
-[`bool`]
+[`bool`] \
 default: `false`
 
 This option is used to toggle standard or verbose logging of the process that converts configuration profile items into array items to be ran by the macOS Onboarder script. 
 
-Setting `appLogging` to `true` will log the `Icon Location`, `Display Name` and `Installomator Label` for each app in `AppInstalls` and `Icon Location`, `App Location` and `Display Name` for each app `AppWatch`. Use the verbose log to ensure that each element has been correctly read from the configuration profile and the exact `string` that has been inserted into the script `array`
+Setting `appLogging` to `true` will log the `Icon Location`, `Display Name` and `Installomator Label` for each app in the `AppInstalls` key and `Icon Location`, `App Location` and `Display Name` for each app in the `AppWatch` key. 
+
+Use the verbose log to ensure that each element has been correctly read from the configuration profile and the exact `string` that has been inserted into the script `array`
 
 Navigate to /var/tmp/jsmacOSOnboarder.log to view log
 
