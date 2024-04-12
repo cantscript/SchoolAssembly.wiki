@@ -53,7 +53,8 @@ Setting the `UserGreeting` to `false` will display the computer name
 If this key is **not** present in the configuration profile it will default to `false`
 
 ### `mainMessage` Key
-[`string`]
+[`string`] \
+default: `Lets install some apps on your device! This might take a while....`
 
 ### `completeTitle` Key
 [`string`]
