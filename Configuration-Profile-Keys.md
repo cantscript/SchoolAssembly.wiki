@@ -45,10 +45,10 @@ default: `false`
 This option is used to toggle between the logged in username or the computer name in the `mainWindow` title. 
 
 Setting the `UserGreeting` to `true` will display the username of the logged in user. 
-<img width="975" alt="Screenshot 2024-04-12 at 06 53 14" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/133e2ea9-7285-4b37-9824-eb806881cf0b">
+<img width="575" alt="Screenshot 2024-04-12 at 06 53 14" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/133e2ea9-7285-4b37-9824-eb806881cf0b">
 
 Setting the `UserGreeting` to `false` will display the computer name
-<img width="975" alt="Screenshot 2024-04-12 at 06 56 11" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/ae53a92d-b270-4e20-8c8c-34de2a7c1afa">
+<img width="575" alt="Screenshot 2024-04-12 at 06 56 11" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/ae53a92d-b270-4e20-8c8c-34de2a7c1afa">
 
 If this key is **not** present in the configuration profile it will default to `false`
 
