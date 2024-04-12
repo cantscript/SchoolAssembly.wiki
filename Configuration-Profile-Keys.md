@@ -26,9 +26,9 @@ This option is used to configure the `applications` who's installation status sh
 School Assembly does not install these items, they should be installed by `VPP`, `App Installers` or Jamf Schools `'In-house' app` option. This option simply checks if the item is present on the device. If the App is not yet present on the device School Assembly holds on this item until it is before moving on to the next
 
 Each app to be checks needs the following stored in a `dict` within the `array`\
-**'appIcon'** \
+**`appIcon`** \
 Location of the icon to be displayed in the information window. Spaces **should not** be escaped \
-_example:_ `/Library/Application Support/School Assembly/keynoteicon.png
+_example:_ /Library/Application Support/School Assembly/keynoteicon.png
 
 **`appLocation`** \
 Location of the app to be checked and watched. Spaces **should not** be escaped \
