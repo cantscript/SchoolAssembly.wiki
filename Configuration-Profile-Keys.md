@@ -42,7 +42,7 @@ If this key is **not** present in the configuration profile it will default to `
 [`bool`] \
 default: `false`
 
-This option is used to toggle between the logged in username or the computer name in the `mainWindow` title. 
+This option is used to toggle between the logged in username or the computer name in the main window greeting. 
 
 <img width="575" alt="Screenshot 2024-04-12 at 06 53 14" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/133e2ea9-7285-4b37-9824-eb806881cf0b">
 
@@ -55,6 +55,13 @@ If this key is **not** present in the configuration profile it will default to `
 ### `mainMessage` Key
 [`string`] \
 default: `Lets install some apps on your device! This might take a while....`
+
+This option is used to set a message in the main window. 
+<img width="575" alt="Screenshot 2024-04-12 at 07 18 43 edit" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/47c83315-83ed-46ec-8347-0c531c636791">
+
+This value can accept markdown notation in order to format (bold, italics, newline) the text that is displayed.
+
+If this key is **not** present in the configuration profile it will display the default `Lets install some apps on your device! This might take a while....` string
 
 ### `completeTitle` Key
 [`string`]
