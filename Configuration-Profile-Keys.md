@@ -39,7 +39,16 @@ Navigate to /var/tmp/jsmacOSOnboarder.log to view log
 If this key is **not** present in the configuration profile it will default to `false`
 
 ### `userGreeting` Key
-[`bool`]
+[`bool`] \
+default: `false`
+
+This option is used to toggle between the logged in username or the computer name in the `mainWindow` title. 
+
+Setting the `UserGreeting` to `true` will display the username of the logged in user. 
+
+Setting the `UserGreeting` to `false` will display the computer name
+
+If this key is **not** present in the configuration profile it will default to `false`
 
 ### `mainMessage` Key
 [`string`]
