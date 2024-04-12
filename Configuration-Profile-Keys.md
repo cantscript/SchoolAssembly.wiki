@@ -6,16 +6,16 @@
 This option is used to configure the `applications` that should be installed via [Installomator](https://github.com/Installomator/Installomator).
 
 Each app to be installed needs the following stored in a `dict` within the `array`\
-**`appIcon`**
-Location of the icon to be displayed in the information window. Spaces **should not** be escaped
+**`appIcon`** \
+Location of the icon to be displayed in the information window. Spaces **should not** be escaped \
 _example:_ `/Library/Application Support/School Assembly/chromeicon.png`
 
-**`appLabel`**
-Installomator label of the app to be installed. Installomator labels can be found [here](https://github.com/Installomator/Installomator/blob/main/Labels.txt)
+**`appLabel`** \
+Installomator label of the app to be installed. Installomator labels can be found [here](https://github.com/Installomator/Installomator/blob/main/Labels.txt) \
 _example:_ `googlechromepkg`
 
-**`appName`**
-The text to be displayed in the information window. This can be different than the installomator label
+**`appName`** \
+The text to be displayed in the information window. This can be different than the installomator label \
 _example:_ `Chrome Browser`
 
 ### `AppWatch` Key
@@ -26,16 +26,16 @@ This option is used to configure the `applications` who's installation status sh
 School Assembly does not install these items, they should be installed by `VPP`, `App Installers` or Jamf Schools `'In-house' app` option. This option simply checks if the item is present on the device. If the App is not yet present on the device School Assembly holds on this item until it is before moving on to the next
 
 Each app to be checks needs the following stored in a `dict` within the `array`\
-**appIcon**
-Location of the icon to be displayed in the information window. Spaces **should not** be escaped
+**'appIcon'** \
+Location of the icon to be displayed in the information window. Spaces **should not** be escaped \
 _example:_ `/Library/Application Support/School Assembly/keynoteicon.png
 
-**appLocation**
-Location of the app to be checked and watched. Spaces **should not** be escaped
+**`appLocation`** \
+Location of the app to be checked and watched. Spaces **should not** be escaped \
 _example:_ `/Library/Applications/Keynote.app`
 
-**appName**
-The text to be displayed in the information window. This can be different than the actual name of the app _(ie Teams instead of Microsoft Teams New)_
+**`appName`** \
+The text to be displayed in the information window. This can be different than the actual name of the app _(ie Teams instead of Microsoft Teams New)_ \
 _example:_ `Keynote`
 
 ---
