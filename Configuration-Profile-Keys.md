@@ -56,7 +56,7 @@ If this key is **not** present in the configuration profile it will default to `
 [`string`] \
 default: `Lets install some apps on your device! This might take a while....`
 
-This option is used to set a message in the main window. 
+This option is used to set a `message` in the main window. 
 <img width="575" alt="Screenshot 2024-04-12 at 07 18 43 edit" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/47c83315-83ed-46ec-8347-0c531c636791">
 
 This value can accept markdown notation in order to format (bold, italics, newline) the text that is displayed.
@@ -64,8 +64,21 @@ This value can accept markdown notation in order to format (bold, italics, newli
 If this key is **not** present in the configuration profile it will display the default `Lets install some apps on your device! This might take a while....` string
 
 ### `completeTitle` Key
-[`string`]
+[`string`] \
+default: `Complete`
+
+This option is used to set the `title` in the complete window used to inform users that the process it complete
+
+If this key is **not** present in the configuration profile it will display the default `Complete` string
 
 ### `completeMessage` Key
-[`string`]
+[`string`] \ 
+default: `Your device is now ready. Go be awesome!`
+
+This option is used to set a `message` in the complete window used to inform users that the process it complete
+
+
+This value can accept markdown notation in order to format (bold, italics, newline) the text that is displayed.
+
+If this key is **not** present in the configuration profile it will display the default `Your device is now ready. Go be awesome!` string
 
