@@ -26,7 +26,7 @@ _example:_ `Chrome Browser`
 
 This option is used to configure the `applications` who's installation status should be checked via a `watchpath`
 
-<img width="976" alt="watch app icon and name" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/5ee201db-ba7a-4e04-953a-08699918847c">
+<img width="576" alt="watch app icon and name" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/5ee201db-ba7a-4e04-953a-08699918847c">
 
 School Assembly does not install these items, they should be installed by `VPP`, `App Installers` or Jamf Schools `'In-house' app` option. This option simply checks if the item is present on the device. If the App is not yet present on the device School Assembly holds on this item until it is before moving on to the next
 
