@@ -96,7 +96,8 @@ default: `Lets install some apps on your device! This might take a while....`
 
 This option is used to set a `message` in the main window. 
 
-<img width="576" alt="MainMessage" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/d527a32b-0b96-4b9e-ac0f-21c438fe561d">
+<img width="576" alt="MainMessage" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/68fc6e2c-f437-4470-8799-5d3a42263d4e">
+
 
 This value can accept markdown notation in order to format (bold, italics, newline) the text that is displayed.
 
