@@ -81,7 +81,8 @@ default: `false`
 
 This option is used to toggle between the logged in username or the computer name in the main window greeting. 
 
-<img width="575" alt="Screenshot 2024-04-12 at 06 53 14" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/133e2ea9-7285-4b37-9824-eb806881cf0b">
+<img width="576" alt="User Greeting" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/30668f1c-cb71-43f7-a94e-f2c68e39d278">
+
 
 Setting the `UserGreeting` to `true` will display the username of the logged in user. 
 
@@ -94,7 +95,8 @@ If this key is **not** present in the configuration profile it will default to `
 default: `Lets install some apps on your device! This might take a while....`
 
 This option is used to set a `message` in the main window. 
-<img width="575" alt="Screenshot 2024-04-12 at 07 18 43 edit" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/47c83315-83ed-46ec-8347-0c531c636791">
+
+<img width="576" alt="MainMessage" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/d527a32b-0b96-4b9e-ac0f-21c438fe561d">
 
 This value can accept markdown notation in order to format (bold, italics, newline) the text that is displayed.
 
