@@ -109,6 +109,9 @@ default: `Complete`
 
 This option is used to set the `title` in the complete window used to inform users that the process it complete
 
+<img width="452" alt="Complete title" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/c48bd4db-9e0d-4f66-8683-014979ef6b8c">
+
+
 If this key is **not** present in the configuration profile it will display the default `Complete` string
 
 ### `completeMessage` Key
@@ -116,6 +119,8 @@ If this key is **not** present in the configuration profile it will display the 
 default: `Your device is now ready. Go be awesome!`
 
 This option is used to set a `message` in the complete window used to inform users that the process it complete
+
+<img width="452" alt="complete message" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/4e8fb557-6081-4005-b742-0c175af7309c">
 
 
 This value can accept markdown notation in order to format (bold, italics, newline) the text that is displayed.
