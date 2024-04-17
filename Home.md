@@ -2,7 +2,7 @@
 
 ### School Assembly Tool for Jamf School
 
-School Assembly is a tool created specifically with Jamf School in mind using [Installomator] (https://github.com/Installomator/Installomator) and [swiftDialog](https://github.com/bartreardon/swiftDialog) to provide feedback to users during onboarding. 
+School Assembly is a tool created specifically with Jamf School in mind using [Installomator](https://github.com/Installomator/Installomator) and [swiftDialog](https://github.com/bartreardon/swiftDialog) to provide feedback to users during onboarding. 
 
 Although many onboarding tools exist for macOS most, if not all are completely focused on Jamf Pro deployments. To enable these tools to work with Jamf School they either have limitations or will need editing before use with Jamf School. For many Jamf School Admins this might already be a barrier to entry, especially if scripting is not in their wheelhouse. 
 
