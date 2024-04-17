@@ -5,6 +5,9 @@
 
 This option is used to configure the `applications` that should be installed via [Installomator](https://github.com/Installomator/Installomator).
 
+<img width="576" alt="Installo app icon name" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/770fb978-3340-47c0-a73f-a2cd4afa735d">
+
+
 Each app to be installed needs the following stored in a `dict` within the `array`\
 **`appIcon`** \
 Location of the icon to be displayed in the information window. Spaces **should not** be escaped \
@@ -22,6 +25,8 @@ _example:_ `Chrome Browser`
 [`array` of `dict`]
 
 This option is used to configure the `applications` who's installation status should be checked via a `watchpath`
+
+<img width="976" alt="watch app icon and name" src="https://github.com/darlow86/JSmacOS-Onboarder/assets/123949240/5ee201db-ba7a-4e04-953a-08699918847c">
 
 School Assembly does not install these items, they should be installed by `VPP`, `App Installers` or Jamf Schools `'In-house' app` option. This option simply checks if the item is present on the device. If the App is not yet present on the device School Assembly holds on this item until it is before moving on to the next
 
