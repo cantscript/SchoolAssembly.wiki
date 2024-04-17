@@ -1,8 +1,10 @@
 # WIP: Wiki for Version 2.0 only - Not Current Version
 
-### macOS Onboarder for Jamf School
+### School Assembly Tool for Jamf School
 
-why this tool was created
+School Assembly is a tool created specifically with Jamf School in mind using Installomator and swiftDialog to provide feedback to users during onboarding. 
+
+
 
 ### What Does macOS Onboarder for Jamf School Do?
 
