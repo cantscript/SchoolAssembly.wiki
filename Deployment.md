@@ -41,11 +41,55 @@ Once you have created an icon package upload to Jamf School by
 
 ### *(Optional)* Create a single Package including Installomator & Icons
 
+As an alternative to adding the installomator package to Jamf school and then creating an icon package and adding a second package to Jamf School. Create a single package using Jamf Composer or other tool which includes both the Installomator tool and the icons, creating a custom 'repackaged' version of Installomator for your deployment. 
 
-### Creating a School Assembly Configuration Profile
+Start with [Creating Package Sources From Existing Packages](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Creating_Package_Sources_from_Existing_Packages.html) using Installomator as the existing package and then add your folder with the icons using the [Creating Package Sources with Drag and Drop](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Creating_Package_Sources_with_Drag_and_Drop.html) method before building the package
 
+Refer to the Jamf [Composer User Guide](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Composer_Overview.html) for best practises
 
+---
 
-### Deploying jsmacos-onboarder Script via Jamf School
+### **Step 3:** Creating a School Assembly Configuration Profile
+
+The School Assembly Tool is configured and controlled by a Configuration Profile which is delivered by Jamf School like any other profile. This is so that an admin does not need to worry about editing the School Assembly script and accidentally making an edit that would break the script. 
+
+To see what options are controllable and what each option does refer to the [Configuration Profile Keys] section. There is also an [Example Configuration Profile](https://github.com/cantscript/SchoolAssembly/blob/add-plist/plist%20example/com.cantscript.schoolassembly.plist) available. 
+
+If you are familiar with constructing profiles from scratch using tools like BBEdit or PlistEdit Pro that is possible. If you are not, I have created a Profile Manifest to be used with popular GUI profile creator apps [Profile Creator](https://github.com/ProfileCreator/ProfileCreator) and [iMazing Profile Editor](https://imazing.com/profile-editor)
+
+For more information about how to use Profile Creator or iMazing Profile Editor to create a School Assembly see the [Profile Manifest] section. 
+
+**Tip**
+Remember, when adding icon locations, the file path to the icons in the folder deployed with the icon package. 
+*For example:* `/Library/Application Support/SchoolAssembly/Pages.icn`
+*(Using simple, short names for icons is a benefit at this stage.)*
+
+Once you have a Configuration Profile ready
+1) Log into Jamf School and navigate to `Profiles` -> `Configuration Profiles` and click `+ Create Profile`
+2) Choose `Upload custom profile`
+3) Navigate to the School Assembly Profile on your machine and drag to the Jamf School window
+4) Once uploaded click `next`
+5) Add a `Profile Name` (and a `Description`, as required) and click `Next`
+6) Click `Finish` on the next page
+7) Click `Save`
+
+See the Jamf School documentation for more information on [Device Profiles](https://learn.jamf.com/en-US/bundle/jamf-school-documentation/page/Device_Profiles.html)
+
+---
+
+### **Step 4:** Adding School Assembly Script to Jamf School
+
+Before you can add scripts to Jamf School you must first [enable the Scripting Module](https://learn.jamf.com/en-US/bundle/jamf-school-documentation/page/Scripts.html) for your environment
+
+Once the Scripting Module is enabled for your environment navigate to the [School Assembly script](https://github.com/cantscript/SchoolAssembly/blob/add-plist/SchoolAssembly.sh) page and copy the entire contains of the script
+
+Next in Jamf School
+1) Navigate to `Scripts` and click on `+ Create new script`
+2) Name the script `School Assembly`
+3) In the `When to run` dropdown menu select `Just once`
+4) In the `Content` window paste the script contain
+5) Click `Save`
+
+See the Jamf School documentation for more information on [Scripts](https://learn.jamf.com/en-US/bundle/jamf-school-documentation/page/Scripts.html)
 
 ### Creating an Onboarding Experience Workflow with Jamf School
