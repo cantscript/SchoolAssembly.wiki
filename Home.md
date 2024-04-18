@@ -65,8 +65,8 @@ App icons referenced by a configuration profile need to be on the device prior t
 ### School Assembly Elements
 
 In order to use School Assembly you will need
-1) The [School Assembly Script](https://github.com/cantscript/SchoolAssembly/blob/add-plist/SchoolAssembly.sh)
-2) A configured School Assembly Configuration Profile ([Example Configuration Profile](https://github.com/cantscript/SchoolAssembly/blob/add-plist/plist%20example/com.cantscript.schoolassembly.plist) for reference)
+1) The [School Assembly Script](https://github.com/cantscript/SchoolAssembly/blob/main/SchoolAssembly.sh)
+2) A configured School Assembly Configuration Profile ([Example Configuration Profile](https://github.com/cantscript/SchoolAssembly/blob/main/plist%20example/com.cantscript.schoolassembly.plist) for reference)
 
 To discover the options available for a configurations see [Configuration Profile Keys](https://github.com/cantscript/SchoolAssembly/wiki/Configuration-Profile-Keys) \
 For ways to create a configuration profile see [Profile Manifest](https://github.com/cantscript/SchoolAssembly/wiki/Profile-Manifest)
