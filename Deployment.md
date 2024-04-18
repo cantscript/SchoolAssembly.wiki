@@ -9,11 +9,15 @@ Since School Assembly requires Installomator, the first step to any deployment i
 
 See the Jamf School documentation for more information on [In-House Content Distribution](https://learn.jamf.com/en-US/bundle/jamf-school-documentation/page/In-House_Content_Distribution.html)
 
+---
+
 ### *(Optional)* Adding swiftDialog to Jamf School
 
 School Assembly has been created to try and keep things as simple as possible. As such swiftDialog will be installed, if it's not already installed on the target device(s), when the School Assembly Tool is ran. 
 
 However, if you'd like to maintain the swiftDialog installation yourself, acquire the [latest version](https://github.com/swiftDialog/swiftDialog/releases) of swiftDialog and run through the same steps as adding Installomator to Jamf School
+
+---
 
 ### **Step 2:** Creating An Icon Package
 
@@ -27,7 +31,11 @@ To package the icons use a tool like [Jamf Composer](https://www.jamf.com/produc
 - Rename the icons that you choose to simple, shorter names. This will help when creating the configuration profile
 - Store all the icons in a location that isn't easily found by users and make sure that all users have read access to the folder. A suggested location is `/Library/Application Support/SchoolAssembly`
 
-### Creating and Deploying macOS Onboarder Configuration Profile
+---
+
+### Creating a School Assembly Configuration Profile
+
+
 
 ### Deploying jsmacos-onboarder Script via Jamf School
 
