@@ -53,7 +53,7 @@ Refer to the Jamf [Composer User Guide](https://learn.jamf.com/en-US/bundle/comp
 
 The School Assembly Tool is configured and controlled by a Configuration Profile which is delivered by Jamf School like any other profile. This is so that an admin does not need to worry about editing the School Assembly script and accidentally making an edit that would break the script. 
 
-To see what options are controllable and what each option does refer to the [Configuration Profile Keys] section. There is also an [Example Configuration Profile](https://github.com/cantscript/SchoolAssembly/blob/add-plist/plist%20example/com.cantscript.schoolassembly.plist) available. 
+To see what options are controllable and what each option does refer to the [Configuration Profile Keys](https://github.com/cantscript/SchoolAssembly/wiki/Configuration-Profile-Keys) section. There is also an [Example Configuration Profile](https://github.com/cantscript/SchoolAssembly/blob/add-plist/plist%20example/com.cantscript.schoolassembly.plist) available. 
 
 If you are familiar with constructing profiles from scratch using tools like BBEdit or PlistEdit Pro that is possible. If you are not, I have created a Profile Manifest to be used with popular GUI profile creator apps [Profile Creator](https://github.com/ProfileCreator/ProfileCreator) and [iMazing Profile Editor](https://imazing.com/profile-editor)
 
