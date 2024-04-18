@@ -12,7 +12,7 @@ As most people prefer to work with tick boxes, dropdown menus and text boxes too
 You will find a [Configuration Profile Manifest](https://github.com/darlow86/JSmacOS-Onboarder/tree/add-plist/Profile%20Configuration%20Manifest) which you can download onto your admin machine and import into either of these tools to make building the School Assembly profile much easier. 
 
 
+Instructions of how to import the `Profile Manifest` are best found on the pages for Profile Creator or iMazing Profile Editor as they will have the most up to date information 
 
-### Manifest Location for Profile Creator
-
-### Manifest Location for iMazing Profile Editor
+[Importing Manifest Files to Profile Creator](https://github.com/ProfileCreator/ProfileManifests/wiki/Getting-Started)
+[Importing Manifest Files to iMazing Profile Editor](https://imazing.com/guides/imazing-profile-editor-working-with-custom-preference-manifests)
