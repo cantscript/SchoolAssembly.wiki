@@ -117,9 +117,33 @@ Now everything is in place to create the workflow
 **Step 1: Create Target Devices Smart Group**
 1) Navigate to `Devices` -> `Device Groups` and click `+ Add Group`
 2) Name the group `School Assembly Workflow` and click `Smart Group`
-3) Click `Profiles` and click `Automatic` next to the `Assembly Deployed` Profile
+3) Click `Profiles` and click `Automatic` next to the `Assembly Deployed` and `School Assembly Configuration` profiles *(this is the profile you created in the `Creating a School Assembly Configuration Profile` step)* 
 4) Click `Apps` and click `Automatic` next to your Installomator and Icon packages
 5) Click `Members` and `+ Add Filter`
 6) Select `Automated Device Enrolment Profile` -> `equals` -> `School Assembly Onboarding`
-7) Click `Finish`
+7) Click `Finish` \
 *(this group deploys Installomator and the Icon packages before commands for other installations take place)*
+
+**Step 2: Add Script to Target Devices Smart Group**
+1) Navigate to `Scripts` and click on the `School Assembly` script
+2) Click the `+` and choose the `School Assembly Workflow` group
+3) Click `Save`
+
+**Step 3: Add All Additional Content & Configuration to Target Devices**
+1) Navigate to `Devices` -> `Device Groups` and click `+ Add Group`
+2) Name the group `macOS Management & Apps` and click `Smart Group`
+3) Click `Profiles` and add any and all other configuration profiles needed to deploy the target device(s)
+4) Click `Apps` and add any and all other Apps needed to deploy the target devices(s) *(remember, for best results these apps should be checked by the School Assembly Tool)* 
+5) Click `Members` and `+ Add Filter`
+6) Select `Operating System` -> `equals` -> `macOS`, leave the `min` and `max` boxes blank *(this targets only macOS devices)*
+7) Click `+ Add Filter`
+8) Select `Managed Profile (Installed)` -> `equals` -> `Assembly Deployed` *(this ensures that other configuration and app install commands get trigger AFTER commands to install the School Assembly Tool and configurations have been triggered)*
+9) Click `Finish`
+
+**Step 4: Assign DEP profile, wiped devices (or unbox) and enrol**
+1) Navigate to `Devices` -> `Automated Device Enrollment`
+2) Select the target device(s) with the check box and select `Assign Profile`
+3) Select the profile `School Assembly Onboarding` and click `Save`
+4) When ready wipe the device (done whichever way works for your environment)
+
+Once the device and been wiped and has been enrolled back into Jamf School is will run School Assembly the first time the first user logs in, completing the onboarding process. 
