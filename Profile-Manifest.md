@@ -14,5 +14,5 @@ You will find a [Configuration Profile Manifest](https://github.com/cantscript/S
 
 Instructions of how to import the `Profile Manifest` are best found on the pages for Profile Creator or iMazing Profile Editor as they will have the most up to date information 
 
-[Importing Manifest Files to Profile Creator](https://github.com/ProfileCreator/ProfileManifests/wiki/Getting-Started)
+[Importing Manifest Files to Profile Creator](https://github.com/ProfileCreator/ProfileManifests/wiki/Getting-Started) \
 [Importing Manifest Files to iMazing Profile Editor](https://imazing.com/guides/imazing-profile-editor-working-with-custom-preference-manifests)
