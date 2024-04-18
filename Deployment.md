@@ -31,6 +31,12 @@ To package the icons use a tool like [Jamf Composer](https://www.jamf.com/produc
 - Rename the icons that you choose to simple, shorter names. This will help when creating the configuration profile
 - Store all the icons in a location that isn't easily found by users and make sure that all users have read access to the folder. A suggested location is `/Library/Application Support/SchoolAssembly`
 
+Once you have created an icon package upload to Jamf School by
+1) Navigating to `Apps` -> `Inventory` and click `+ Add App`
+2) Choose `Add In-House macOS Package`
+3) Navigate to the Icon package on your machine and drag to the Jamf School window
+4) Once uploaded click `save`
+
 ---
 
 ### *(Optional)* Create a single Package including Installomator & Icons
