@@ -10,6 +10,8 @@ Although many onboarding tools exist for macOS most, if not all are completely f
 
 The goal of School Assembly is to provide an onboarding tool that requires zero scripting knowledge. An admin simply copies the script into the Jamf School console and then configures it using a Configuration Profile, no need to touch the script.  
 
+---
+
 ### What Does School Assembly Do?
 
 School Assembly has two different stages. The first utilises Installomator to **install** applications directly from vendors, displays the list of apps to install via the School Assembly window and providing feedback on their status. 
@@ -33,8 +35,9 @@ Further than the headline feature above School Assembly goes through the followi
 
 <img width="452" alt="Screenshot 2024-04-17 at 04 00 56" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/9b87cf7b-7965-4594-bd64-55027ec78106">
 
-
 School Assembly produces a log that can be found at /var/tmp/jsmacOSOnboarder.log
+
+---
 
 ### School Assembly Dependancies
 
@@ -57,7 +60,21 @@ App icons referenced by a configuration profile need to be on the device prior t
 **V2.0 does not allow for images references to be from the internet.** \
 *(This is a current limitation of the School Assembly Tool logic in this version. I hope to fix this in a future version)*
 
+---
+
 ### School Assembly Elements
+
+In order to use School Assembly you will need
+1) The [School Assembly Script](https://github.com/cantscript/SchoolAssembly/blob/add-plist/SchoolAssembly.sh)
+2) A configured School Assembly Configuration Profile ([Example Configuration Profile](https://github.com/cantscript/SchoolAssembly/blob/add-plist/plist%20example/com.cantscript.schoolassembly.plist) for reference)
+
+To discover the options available for a configurations see 
+For ways to create a configuration profile see
+
+**Note**
+If the School Assembly Tool is ran without a configuration profile installed the tool will quit and will provide a message onscreen
+
+<img width="452" alt="Screenshot 2024-04-18 at 12 26 53" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/c2475c18-0168-40cf-adfd-efbab4c6c301">
 
 
 
