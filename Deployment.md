@@ -23,9 +23,9 @@ However most people will want to display the icon of the app that is currently b
 
 To package the icons use a tool like [Jamf Composer](https://www.jamf.com/products/jamf-composer/). Please refer to the [Composer User Guide](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Composer_Overview.html) for information on how to use the tool
 
-**Some recommendations** \
+**Some recommendations** 
 - Rename the icons that you choose to simple, shorter names. This will help when creating the configuration profile
-- Store all the icons in a location that isn't easily found by users and make sure that all users have read access to the folder. A suggested location is '/Library/Application Support/SchoolAssembly'
+- Store all the icons in a location that isn't easily found by users and make sure that all users have read access to the folder. A suggested location is `/Library/Application Support/SchoolAssembly`
 
 ### Creating and Deploying macOS Onboarder Configuration Profile
 
