@@ -57,7 +57,7 @@ To see what options are controllable and what each option does refer to the [Con
 
 If you are familiar with constructing profiles from scratch using tools like BBEdit or PlistEdit Pro that is possible. If you are not, I have created a Profile Manifest to be used with popular GUI profile creator apps [Profile Creator](https://github.com/ProfileCreator/ProfileCreator) and [iMazing Profile Editor](https://imazing.com/profile-editor)
 
-For more information about how to use Profile Creator or iMazing Profile Editor to create a School Assembly see the [Profile Manifest] section. 
+For more information about how to use Profile Creator or iMazing Profile Editor to create a School Assembly see the [Profile Manifest](https://github.com/cantscript/SchoolAssembly/wiki/Profile-Manifest) section. 
 
 **Tip**
 Remember, when adding icon locations, the file path to the icons in the folder deployed with the icon package. 
