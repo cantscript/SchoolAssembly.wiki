@@ -35,7 +35,8 @@ Further than the headline feature above School Assembly goes through the followi
 
 <img width="452" alt="Screenshot 2024-04-17 at 04 00 56" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/9b87cf7b-7965-4594-bd64-55027ec78106">
 
-School Assembly produces a log that can be found at /var/tmp/jsmacOSOnboarder.log
+School Assembly produces a log that can be found at `/var/tmp/jsmacOSOnboarder.log`
+Once School Assembly has ran it creates a done flag in the following location which will prevent further runs of School Assembly, until removed: `/Users/Shared/.SchoolAssembed`
 
 ---
 
