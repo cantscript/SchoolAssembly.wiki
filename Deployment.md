@@ -148,4 +148,4 @@ Now everything is in place to create the workflow
 
 Once the device and been wiped and has been enrolled back into Jamf School is will run School Assembly the first time the first user logs in, completing the onboarding process. 
 
-[An Example of this workflow in action can be seen here](https://www.youtube.com/watch?v=WCSfqb3KK5A)
+[An Example of this workflow in action can be seen here](https://www.youtube.com/watch?v=WCSfqb3KK5A) starting at 02:30
