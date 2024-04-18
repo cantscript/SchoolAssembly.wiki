@@ -33,6 +33,9 @@ To package the icons use a tool like [Jamf Composer](https://www.jamf.com/produc
 
 ---
 
+### *(Optional)* Create a single Package including Installomator & Icons
+
+
 ### Creating a School Assembly Configuration Profile
 
 
