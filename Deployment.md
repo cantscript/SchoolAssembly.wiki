@@ -92,4 +92,34 @@ Next in Jamf School
 
 See the Jamf School documentation for more information on [Scripts](https://learn.jamf.com/en-US/bundle/jamf-school-documentation/page/Scripts.html)
 
-### Creating an Onboarding Experience Workflow with Jamf School
+---
+
+### **Step 5:** Creating a School Assembly Workflow With Jamf School
+
+With the above steps complete you now have all of the additional parts added to Jamf School. It's time to create a workflow to make use of the tool. There are multiple ways that you can do this but the one described below is intended to be used with new devices or devices that are being redeployed. 
+
+There are two additional things to create in the Jamf School Console before building out the workflow. 
+
+**Create Assembly Deployed Trigger Profile**
+1) Navigate to `Profiles` -> `Configuration Profiles` and click `+ Create Profile`
+2) Select `macOS`, then`Device Enrollment` and click `Next`
+3) Name the Profile `Assembly Deployed` and click `Next`
+4) Click `Finish` in the next window
+5) Click `Save`
+
+**Create Assembly Target DEP Profile**
+1) Navigate to `Profiles` -> `Automated Device Enrollment Profiles` and click `+ macOS`
+2) Name the Profile `School Assembly Onboarding`
+3) Configure the rest of the profile as required but it is recommended, where possible, to use the `Enable Zero-Touch Setup` option
+
+Now everything is in place to create the workflow
+
+**Step 1: Create Target Devices Smart Group**
+1) Navigate to `Devices` -> `Device Groups` and click `+ Add Group`
+2) Name the group `School Assembly Workflow` and click `Smart Group`
+3) Click `Profiles` and click `Automatic` next to the `Assembly Deployed` Profile
+4) Click `Apps` and click `Automatic` next to your Installomator and Icon packages
+5) Click `Members` and `+ Add Filter`
+6) Select `Automated Device Enrolment Profile` -> `equals` -> `School Assembly Onboarding`
+7) Click `Finish`
+*(this group deploys Installomator and the Icon packages before commands for other installations take place)*
