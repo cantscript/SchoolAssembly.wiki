@@ -69,7 +69,7 @@ In order to use School Assembly you will need
 2) A configured School Assembly Configuration Profile ([Example Configuration Profile](https://github.com/cantscript/SchoolAssembly/blob/add-plist/plist%20example/com.cantscript.schoolassembly.plist) for reference)
 
 To discover the options available for a configurations see [Configuration Profile Keys](https://github.com/cantscript/SchoolAssembly/wiki/Configuration-Profile-Keys) \
-For ways to create a configuration profile see [Profile Manifest]
+For ways to create a configuration profile see [Profile Manifest](https://github.com/cantscript/SchoolAssembly/wiki/Profile-Manifest)
 
 **Note** \
 If the School Assembly Tool is ran without a configuration profile installed the tool will quit and will provide a message onscreen
