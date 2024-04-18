@@ -9,7 +9,7 @@ As most people prefer to work with tick boxes, dropdown menus and text boxes too
 <img width="857" alt="SCR-20240418-nzce" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/4c660316-67ba-4ade-a725-d923c6e54d74">
 
 
-You will find a [Configuration Profile Manifest](https://github.com/darlow86/JSmacOS-Onboarder/tree/add-plist/Profile%20Configuration%20Manifest) which you can download onto your admin machine and import into either of these tools to make building the School Assembly profile much easier. 
+You will find a [Configuration Profile Manifest](https://github.com/cantscript/SchoolAssembly/blob/main/Profile%20Configuration%20Manifest/com.cantscript.schoolassembly.plist) which you can download onto your admin machine and import into either of these tools to make building the School Assembly profile much easier. 
 
 
 Instructions of how to import the `Profile Manifest` are best found on the pages for Profile Creator or iMazing Profile Editor as they will have the most up to date information 
