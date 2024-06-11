@@ -11,7 +11,7 @@ See the Jamf School documentation for more information on [In-House Content Dist
 
 ---
 
-### *(Optional)* Adding swiftDialog to Jamf School
+### *(Optional - A)* Adding swiftDialog to Jamf School
 
 School Assembly has been created to try and keep things as simple as possible. As such swiftDialog will be installed, if it's not already installed on the target device(s), when the School Assembly Tool is ran. 
 
@@ -19,11 +19,15 @@ However, if you'd like to maintain the swiftDialog installation yourself, acquir
 
 ---
 
-### **Step 2:** Creating An Icon Package
+### *(Optional - B1)* Creating An Icon Package
 
-Due to a current "logic issue" with the School Assembly Tool we can only use icon that are local to the device. There are many system icons that can be used with the School Assembly Tool without needing to create an additional package. 
+Adding icons to School Assembly can be done by entering a URL value in the `appIcon` key of the configuration profile *(next step)* or by entering a location of a local icon. An admin can also choose to mix both icons from the web and local icons
 
-However most people will want to display the icon of the app that is currently being installed or checked. This requires that you collect the icons needed for the workflow, place them somewhere and then package them up ready for deployment with Jamf School.
+There are many system icons that can be used with the School Assembly Tool without needing to create an additional package. 
+
+However most people will want to display the icon of the app that is currently being installed or checked.  
+
+This requires that you collect the icons needed for the workflow, place them somewhere and then package them up ready for deployment with Jamf School.
 
 To package the icons use a tool like [Jamf Composer](https://www.jamf.com/products/jamf-composer/). Please refer to the [Composer User Guide](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Composer_Overview.html) for information on how to use the tool
 
@@ -39,7 +43,7 @@ Once you have created an icon package upload to Jamf School by
 
 ---
 
-### *(Optional)* Create a single Package including Installomator & Icons
+### *(Optional -B2)* Create a single Package including Installomator & Icons
 
 As an alternative to adding the installomator package to Jamf school and then creating an icon package and adding a second package to Jamf School. Create a single package using Jamf Composer or other tool which includes both the Installomator tool and the icons, creating a custom 'repackaged' version of Installomator for your deployment. 
 
@@ -49,7 +53,7 @@ Refer to the Jamf [Composer User Guide](https://learn.jamf.com/en-US/bundle/comp
 
 ---
 
-### **Step 3:** Creating a School Assembly Configuration Profile
+### **Step 2:** Creating a School Assembly Configuration Profile
 
 The School Assembly Tool is configured and controlled by a Configuration Profile which is delivered by Jamf School like any other profile. This is so that an admin does not need to worry about editing the School Assembly script and accidentally making an edit that would break the script. 
 
@@ -60,7 +64,12 @@ If you are familiar with constructing profiles from scratch using tools like BBE
 For more information about how to use Profile Creator or iMazing Profile Editor to create a School Assembly see the [Profile Manifest](https://github.com/cantscript/SchoolAssembly/wiki/Profile-Manifest) section. 
 
 **Tip**
-Remember, when adding icon locations, the file path to the icons in the folder deployed with the icon package. 
+Remember, when adding icon locations, the file path to the icons can be 
+1) Icons bundled with with the system *(file path)* \
+*For example:* `/System/Library/CoreServices/CoreTypes.bundle/Contents/Resources/ToolbarFavoritesIcon.icns`
+2) Icons found in on the web *(URL)* \
+*For example:* `https://macadmins.software/icons/Office-Union-1024.png`
+3) Icons deployed with the optional *(B1)* icon package \
 *For example:* `/Library/Application Support/SchoolAssembly/Pages.icn`
 *(Using simple, short names for icons is a benefit at this stage.)*
 
@@ -77,7 +86,7 @@ See the Jamf School documentation for more information on [Device Profiles](http
 
 ---
 
-### **Step 4:** Adding School Assembly Script to Jamf School
+### **Step 3:** Adding School Assembly Script to Jamf School
 
 Before you can add scripts to Jamf School you must first [enable the Scripting Module](https://learn.jamf.com/en-US/bundle/jamf-school-documentation/page/Scripts.html) for your environment
 
@@ -94,7 +103,7 @@ See the Jamf School documentation for more information on [Scripts](https://lear
 
 ---
 
-### **Step 5:** Creating a School Assembly Workflow With Jamf School
+### **Step 4:** Creating a School Assembly Workflow With Jamf School
 
 With the above steps complete you now have all of the additional parts added to Jamf School. It's time to create a workflow to make use of the tool. There are multiple ways that you can do this but the one described below is intended to be used with new devices or devices that are being redeployed. 
 
