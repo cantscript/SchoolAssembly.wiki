@@ -52,12 +52,13 @@ Use one of the following to deliver Installomator to target device(s) with Jamf 
 2) Deploying via a package and then running School Assembly Tool
 
 
-_**App Icons**_
+_**v2.1+ Dependancy Removed: App Icons**_ \
+Versions previous to 2.1 required icons referenced in the Config Profile to be on the device prior to School Assembly running. 
 
-App icons referenced by a configuration profile need to be on the device prior to running this tool. If you deploy Installomator by a package you could create a custom package which includes both Installomator and the required app icons and deploy that you your target device(s)
+As of v2.1 an admin can enter a URL as a value in the `appIcon` key removing the need to package and deploy icons along with Installomator
 
-**V2.0 does not allow for images references to be from the internet.** \
-*(This is a current limitation of the School Assembly Tool logic in this version. I hope to fix this in a future version)*
+*NOTE: This is addtional funcationality, as an admin you can use local icons or icons hosted on the web*
+
 
 ---
 
@@ -74,8 +75,5 @@ For ways to create a configuration profile see [Profile Manifest](https://github
 If the School Assembly Tool is ran without a configuration profile installed the tool will quit and will provide a message onscreen
 
 <img width="452" alt="Screenshot 2024-04-18 at 12 26 53" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/c2475c18-0168-40cf-adfd-efbab4c6c301">
-
-
-
 
 
