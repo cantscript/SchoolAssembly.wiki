@@ -1,6 +1,10 @@
+# School Assembly
+
 <p align="center">
 <img width="256" alt="mac1024" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/df92e217-9935-4614-8849-eb14d301da2f">
 </p>
+
+----
 
 ### School Assembly Tool for Jamf School
 
