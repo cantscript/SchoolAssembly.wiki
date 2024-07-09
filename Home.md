@@ -84,4 +84,13 @@ If the School Assembly Tool is ran without a configuration profile installed the
 
 <img width="452" alt="Screenshot 2024-04-18 at 12 26 53" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/c2475c18-0168-40cf-adfd-efbab4c6c301">
 
+---
+
+### School Assembly Icon
+
+Since School Assembly v2.1.1 the main window icon will attempt to use the new School Assembly Icon. If School Assembly cannot reach GitHub to pull the icon for display it will default back to the orignal "sync" icon. 
+
+The sync icon is a local system resource which doesn't require a connection to GitHub. 
+
+<img width="476" alt="NewIcon-MainWindow" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/1e726c32-d27e-4fd9-9207-5ea7fadc83c4">
 
