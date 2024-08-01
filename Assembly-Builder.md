@@ -4,7 +4,7 @@ Reduce School Assembly deployment complexity by creating a single package with a
 
 ----
 
-Assembly Builder is a script that accepts a number of build options and results in a _**single package**_ which includes the School Assembly tool, installomator and optionally any icons required. 
+[Assembly Builder](https://github.com/cantscript/SchoolAssembly/blob/main/AssemblyBuilder.sh) is a script that accepts a number of build options and results in a _**single package**_ which includes the School Assembly tool, installomator and optionally any icons required. 
 
 <img width="860" alt="SCR-20240730-oyfc" src="https://github.com/user-attachments/assets/57f09044-9d22-4cd9-a0d1-fd59f255f97d">
 
@@ -98,7 +98,7 @@ Use this option to show the help menu in the terminal window
 
 ### First Usage
 
-Download the Assembly Builder script to an Admin machine and into a suitable memorable location
+Download the [Assembly Builder](https://github.com/cantscript/SchoolAssembly/blob/main/AssemblyBuilder.sh) script to an Admin machine and into a suitable memorable location
 
 Before using the Assembly Builder script you will need to make the script executable. Open Terminal and drag the Assemnly Builder script into the terminal window adding `chmod +x` after the script and press enter
 
@@ -111,7 +111,7 @@ The Script is now ready to use on an admin machine
 
 ### How To Use Assembly Builder
 
-Locate the School Assembly script from the memorable location on the admin machine
+Locate the [Assembly Builder](https://github.com/cantscript/SchoolAssembly/blob/main/AssemblyBuilder.sh) script from the memorable location on the admin machine
 
 Open Terminal and drag the Assembly Builder script into the terminal window. Provide a version number (required) and any optional arguments and press enter.
 
