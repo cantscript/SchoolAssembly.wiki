@@ -69,7 +69,7 @@ Once the Scripting Module is enabled for your environment
 5) Click `Save`
 
 **Note** <br>
-_If you have used the argument `--run` while creating a pkg with Assembly Builder this step can be skipped._
+_If you have used the argument `--run` while creating a pkg with [Assembly Builder](https://github.com/cantscript/SchoolAssembly/blob/main/AssemblyBuilder.sh) this step can be skipped._
 
 See the Jamf School documentation for more information on [Scripts](https://learn.jamf.com/en-US/bundle/jamf-school-documentation/page/Scripts.html)
 
@@ -111,7 +111,7 @@ Now everything is in place to create the workflow
 3) Click `Save` 
 
 **Note** <br>
-This step is not required if you used `--run` option when building your package using Assembly Builder
+This step is not required if you used `--run` option when building your package using [Assembly Builder](https://github.com/cantscript/SchoolAssembly/blob/main/AssemblyBuilder.sh)
 
 **Step 3: Add All Additional Content & Configuration to Target Devices**
 1) Navigate to `Devices` -> `Device Groups` and click `+ Add Group`
