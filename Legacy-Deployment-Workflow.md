@@ -1,7 +1,8 @@
 ## Legacy Deployment Workflow
 
-##### It is recommended as of verion 3.0 that you use the the New Deployment Workflow. For the sake of current users this legacy deployment page is still available. This page will be shut down in a future release. 
---
+**It is recommended as of verion 3.0 that you use the the New Deployment Workflow. For the sake of current users this legacy deployment page is still available. This page will be shut down in a future release.**
+
+---
 
 
 ### **Step 1:** Adding Installomator to Jamf School
