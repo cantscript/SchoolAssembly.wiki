@@ -5,7 +5,6 @@
 </p>
 
 ----
-
 ### School Assembly Tool for Jamf School
 
 School Assembly is a tool created specifically with Jamf School in mind using [Installomator](https://github.com/Installomator/Installomator) and [swiftDialog](https://github.com/bartreardon/swiftDialog) to provide feedback to users during onboarding. This tool will work for both 1:1 and Mac suite deployments but when I set out to build the tool is was aimed at admins that have to run around Mac Suites in the summer. It's much easier to know where your deployment is at when you can see what has and hasn't been installed!
@@ -55,17 +54,10 @@ This workflow utilises
 Installomator must be installed on the target device(s) prior to running.
 swiftDialog will be installed via Installomator in script logic, if not already installed.
 
-Use one of the following to deliver Installomator to target device(s) with Jamf School
-1) By scripting installation before running School Assembly Tool                
-2) Deploying via a package and then running School Assembly Tool
-
-
-_**v2.1+ Dependancy Removed: App Icons**_ \
-Versions previous to 2.1 required icons referenced in the Config Profile to be on the device prior to School Assembly running. 
-
-As of v2.1 an admin can enter a URL as a value in the `appIcon` key removing the need to package and deploy icons along with Installomator
-
-*NOTE: This is addtional funcationality, as an admin you can use local icons or icons hosted on the web*
+Use one of the following to deliver Installomator to target device(s) with Jamf School <br>
+1) **RECOMMENDED** (V3.0+) Use Assembly Builder and deploy to devices <br>
+2) By scripting installation before running School Assembly Tool                <br>
+3) Deploying via a package and then running School Assembly Tool
 
 
 ---
@@ -73,7 +65,7 @@ As of v2.1 an admin can enter a URL as a value in the `appIcon` key removing the
 ### School Assembly Elements
 
 In order to use School Assembly you will need
-1) The [School Assembly Script](https://github.com/cantscript/SchoolAssembly/blob/main/SchoolAssembly.sh)
+1) A package created with Assembly Builder (or The [School Assembly Script](https://github.com/cantscript/SchoolAssembly/blob/main/SchoolAssembly.sh) for "legacy deployment" workflows)
 2) A configured School Assembly Configuration Profile ([Example Configuration Profile](https://github.com/cantscript/SchoolAssembly/blob/main/plist%20example/com.cantscript.schoolassembly.plist) for reference)
 
 To discover the options available for a configurations see [Configuration Profile Keys](https://github.com/cantscript/SchoolAssembly/wiki/Configuration-Profile-Keys) \
@@ -86,11 +78,27 @@ If the School Assembly Tool is ran without a configuration profile installed the
 
 ---
 
-### School Assembly Icon
+### App Icons
+
+App icons for the School Assembly install list can be sourced from icons on the device prior to the School Assembly running or from the internet. 
+
+**Local Icons** <br>
+Local icons need to be on the device _prior_ to School Assembly running. This could be icons included with the system or provided by a package deployed with Jamf School. 
+
+If you wish to include local icons the recommended way is to use the New Deployment Workflow utlising Assembly Builder
+
+If you wish to follow the "Legacy Deployment" you will need to create an icons package seperately. 
+
+**Icons from the Internet**
+You can choose to use icons sourced from the interent instead of using local icons. This stops the need to create an icons package or include icons for Assembly Builder for the deployment.
+
+_You maybe wish to also combine icons from both local and internet sources_
+
+
+### School Assembly Main Window Icon
 
 Since School Assembly v2.1.1 the main window icon will attempt to use the new School Assembly Icon. If School Assembly cannot reach GitHub to pull the icon for display it will default back to the orignal "sync" icon. 
 
 The sync icon is a local system resource which doesn't require a connection to GitHub. 
 
 <img width="476" alt="NewIcon-MainWindow" src="https://github.com/cantscript/SchoolAssembly/assets/123949240/1e726c32-d27e-4fd9-9207-5ea7fadc83c4">
-
