@@ -1,3 +1,9 @@
+## Legacy Deployment Workflow
+
+##### It is recommended as of verion 3.0 that you use the the New Deployment Workflow. For the sake of current users this legacy deployment page is still available. This page will be shut down in a future release. 
+--
+
+
 ### **Step 1:** Adding Installomator to Jamf School
 
 Since School Assembly requires Installomator, the first step to any deployment is ensuring that Installomator is installed on the target device(s). 
